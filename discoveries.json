@@ -1,45 +1,45 @@
 {
-  "date": "2026-11-28",
-  "last_updated": "2026-11-28 04:24 UTC",
+  "date": "2026-11-30",
+  "last_updated": "2026-11-30 03:51 UTC",
   "items": [
     {
-      "title": "Scientists turn one of the world’s hardest-to-recycle plastics into high-performance lubricating oil",
-      "summary": "Virginia Tech scientists have discovered how to transform one of the world's hardest-to-recycle plastics into a valuable ingredient for high-performance engine oil. Their innovative process converts discarded PVC into a useful lubricant material in just three hours. The breakthrough could turn a maj",
-      "category": "AI & Tech",
+      "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
+      "summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered ",
+      "category": "Climate",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261126033501.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
       "impact": 5
     },
     {
-      "title": "These bizarre prehistoric mammals may have been misunderstood for 150 years",
-      "summary": "Giant horned mammals that emerged shortly after the extinction of the dinosaurs may have had far fewer physical differences between males and females than scientists once believed. The discovery challenges a classic example of sexual dimorphism and raises questions about how historical biases have s",
-      "category": "AI & Tech",
+      "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+      "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.",
+      "category": "Science",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261125045310.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
       "impact": 5
     },
     {
-      "title": "For decades, scientists may have misunderstood how brain cells work",
-      "summary": "A major new study challenges a long-standing assumption about how the brain works, revealing that most neurons are versatile multitaskers rather than highly specialized workers. By analyzing recordings from 43 regions of the mouse brain, researchers discovered that although some neurons are dedicate",
-      "category": "AI & Tech",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261125045302.htm",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "category": "Science",
+      "source": "bbc.co.uk",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
       "impact": 5
     },
     {
-      "title": "Scientists identify two ages when children may be most vulnerable to screen time",
-      "summary": "Scientists have identified two potentially critical periods when screen time may be especially detrimental to children's learning and memory: infancy and the start of formal schooling. Greater screen exposure during these developmental windows was linked to poorer academic performance and weaker wor",
-      "category": "Space",
+      "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+      "summary": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the ev",
+      "category": "Biology",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261126033220.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
       "impact": 4
     },
     {
-      "title": "Scientists discover signs of a hidden extinction crisis deep beneath the ocean",
-      "summary": "The deep sea has long been considered a safe haven for marine life, but new genetic research suggests a hidden biodiversity crisis may be unfolding far beneath the waves. Scientists analyzing more than a decade of genetic data from five species of deep-sea fish and shrimp in the Gulf discovered trou",
-      "category": "Climate",
+      "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+      "summary": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
+      "category": "Medicine",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261125045249.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
       "impact": 4
     }
   ]
