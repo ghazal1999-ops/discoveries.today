@@ -1,21 +1,21 @@
 {
-  "date": "2026-11-30",
-  "last_updated": "2026-11-30 03:51 UTC",
+  "date": "2026-12-01",
+  "last_updated": "2026-12-01 11:22 UTC",
   "items": [
-    {
-      "title": "Facing extinction, the world’s largest sea turtle is making a surprising move",
-      "summary": "The world’s largest sea turtle may be adapting to climate change by establishing new nesting grounds along Ecuador’s cooler coastline, where researchers have recorded unprecedented nesting activity and promising hatching rates. The discovery offers a rare glimmer of hope for a critically endangered ",
-      "category": "Climate",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261127203623.htm",
-      "impact": 5
-    },
     {
       "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
       "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.",
       "category": "Science",
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+      "impact": 5
+    },
+    {
+      "title": "Ancient skulls challenge decades of thinking about human evolution",
+      "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have played a much greater role in shaping huma",
+      "category": "AI & Tech",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
       "impact": 5
     },
     {
@@ -27,19 +27,19 @@
       "impact": 5
     },
     {
+      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
+      "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of li",
+      "category": "AI & Tech",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+      "impact": 4
+    },
+    {
       "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
       "summary": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the ev",
       "category": "Biology",
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
-      "impact": 4
-    },
-    {
-      "title": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-      "summary": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
-      "category": "Medicine",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
       "impact": 4
     }
   ]
