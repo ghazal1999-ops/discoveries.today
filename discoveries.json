@@ -1,15 +1,7 @@
 {
-  "date": "2026-12-01",
-  "last_updated": "2026-12-01 11:22 UTC",
+  "date": "2026-12-02",
+  "last_updated": "2026-12-02 17:56 UTC",
   "items": [
-    {
-      "title": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
-      "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.",
-      "category": "Science",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
-      "impact": 5
-    },
     {
       "title": "Ancient skulls challenge decades of thinking about human evolution",
       "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have played a much greater role in shaping huma",
@@ -19,27 +11,35 @@
       "impact": 5
     },
     {
-      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
-      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
-      "category": "Science",
-      "source": "bbc.co.uk",
-      "source_url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
-      "impact": 5
-    },
-    {
-      "title": "Princeton scientists build a computer with living brain cells that could transform AI",
-      "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of li",
-      "category": "AI & Tech",
+      "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+      "summary": "NASA’s Europa Clipper is preparing for a high-speed flyby of Earth that will slingshot it toward Jupiter and one of the solar system’s most promising potentially habitable moons. The maneuver will conserve fuel while giving scientists a rare opportunity to test and calibrate all nine of the spacecra",
+      "category": "Space",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
       "impact": 4
     },
     {
-      "title": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
-      "summary": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the ev",
+      "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
+      "summary": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength. By combining tiny plant-based crystals with a specially designed protein, scientists created a reinforced ice that is 10 times stronger and absorbs 70 times more energy before bre",
       "category": "Biology",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+      "impact": 4
+    },
+    {
+      "title": "600 years of collective happiness research points to one surprisingly simple secret",
+      "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious",
+      "category": "Biology",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+      "impact": 4
+    },
+    {
+      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+      "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potat",
+      "category": "Space",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
       "impact": 4
     }
   ]
