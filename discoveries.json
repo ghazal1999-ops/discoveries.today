@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-02",
-  "last_updated": "2026-12-02 17:56 UTC",
+  "date": "2026-12-03",
+  "last_updated": "2026-12-03 21:54 UTC",
   "items": [
     {
-      "title": "Ancient skulls challenge decades of thinking about human evolution",
-      "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have played a much greater role in shaping huma",
-      "category": "AI & Tech",
+      "title": "Galileo may have built a remarkable telescope that history forgot",
+      "summary": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the famous scientist. If confirmed, the finding would push back the known history of ",
+      "category": "Space",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
       "impact": 5
     },
     {
@@ -16,14 +16,6 @@
       "category": "Space",
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
-      "impact": 4
-    },
-    {
-      "title": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
-      "summary": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength. By combining tiny plant-based crystals with a specially designed protein, scientists created a reinforced ice that is 10 times stronger and absorbs 70 times more energy before bre",
-      "category": "Biology",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
       "impact": 4
     },
     {
@@ -40,6 +32,14 @@
       "category": "Space",
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+      "impact": 4
+    },
+    {
+      "title": "New drug burns fat even on a diet packed with fat and sugar",
+      "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more effi",
+      "category": "Medicine",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
       "impact": 4
     }
   ]
