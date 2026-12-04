@@ -1,23 +1,7 @@
 {
-  "date": "2026-12-03",
-  "last_updated": "2026-12-03 21:54 UTC",
+  "date": "2026-12-04",
+  "last_updated": "2026-12-04 11:21 UTC",
   "items": [
-    {
-      "title": "Galileo may have built a remarkable telescope that history forgot",
-      "summary": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the famous scientist. If confirmed, the finding would push back the known history of ",
-      "category": "Space",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
-      "impact": 5
-    },
-    {
-      "title": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
-      "summary": "NASA’s Europa Clipper is preparing for a high-speed flyby of Earth that will slingshot it toward Jupiter and one of the solar system’s most promising potentially habitable moons. The maneuver will conserve fuel while giving scientists a rare opportunity to test and calibrate all nine of the spacecra",
-      "category": "Space",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
-      "impact": 4
-    },
     {
       "title": "600 years of collective happiness research points to one surprisingly simple secret",
       "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious",
@@ -27,19 +11,35 @@
       "impact": 4
     },
     {
-      "title": "Scientists grow potatoes in simulated Moon soil with remarkable results",
-      "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potat",
-      "category": "Space",
+      "title": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+      "summary": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people see themselves but also in how others perceive them. However, the identified var",
+      "category": "AI & Tech",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
       "impact": 4
     },
     {
-      "title": "New drug burns fat even on a diet packed with fat and sugar",
-      "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more effi",
-      "category": "Medicine",
+      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+      "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle str",
+      "category": "Science",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+      "impact": 4
+    },
+    {
+      "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+      "summary": "Two female gorillas have surprised researchers by repeatedly forming a “living ladder” to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to reach overhead branches. Remarkably, the gorillas rarely display close social bo",
+      "category": "Science",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+      "impact": 4
+    },
+    {
+      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+      "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communica",
+      "category": "Science",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
       "impact": 4
     }
   ]
