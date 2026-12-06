@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "last_updated": "2026-12-05 03:58 UTC",
+  "date": "2026-12-06",
+  "last_updated": "2026-12-06 03:36 UTC",
   "items": [
     {
       "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
@@ -8,14 +8,6 @@
       "category": "Medicine",
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261203012316.htm",
-      "impact": 4
-    },
-    {
-      "title": "Scientists discover a hidden rule of chemistry that could make fuel cells cheaper",
-      "summary": "Scientists have uncovered a hidden chemical principle that explains why pairs of atoms can outperform individual atoms in critical energy conversion reactions. The discovery, combined with AI-powered material design, could unlock cheaper, more efficient fuel cells and accelerate the transition to cl",
-      "category": "AI & Tech",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075031.htm",
       "impact": 4
     },
     {
@@ -27,19 +19,27 @@
       "impact": 4
     },
     {
-      "title": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
-      "summary": "Two female gorillas have surprised researchers by repeatedly forming a “living ladder” to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to reach overhead branches. Remarkably, the gorillas rarely display close social bo",
-      "category": "Science",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
-      "impact": 4
-    },
-    {
       "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
       "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communica",
       "category": "Science",
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+      "impact": 4
+    },
+    {
+      "title": "Scientists discover fish from the 1800s still swimming in an American river",
+      "summary": "Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile, but their extraordinary longevity may be",
+      "category": "Science",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
+      "impact": 4
+    },
+    {
+      "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
+      "summary": "Scientists have used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old. The discovery solves a centuries-old mystery while raising intriguing new questions about the treasure the lock once protected and the m",
+      "category": "AI & Tech",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
       "impact": 4
     }
   ]
