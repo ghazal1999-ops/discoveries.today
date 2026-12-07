@@ -1,7 +1,15 @@
 {
-  "date": "2026-12-06",
-  "last_updated": "2026-12-06 03:36 UTC",
+  "date": "2026-12-07",
+  "last_updated": "2026-12-07 03:53 UTC",
   "items": [
+    {
+      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
+      "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatic",
+      "category": "AI & Tech",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "impact": 5
+    },
     {
       "title": "Popular joint pain supplement glucosamine linked to faster Alzheimer’s progression",
       "summary": "Researchers have uncovered a troubling link between glucosamine, a popular joint health supplement, and a 25% higher likelihood of progressing from mild cognitive impairment to dementia. The findings point to a hidden metabolic dysfunction that may contribute to Alzheimer’s progression and could off",
@@ -32,14 +40,6 @@
       "category": "Science",
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200715.htm",
-      "impact": 4
-    },
-    {
-      "title": "Scientists finally crack the secret code of a 400-year-old shipwreck lock",
-      "summary": "Scientists have used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old. The discovery solves a centuries-old mystery while raising intriguing new questions about the treasure the lock once protected and the m",
-      "category": "AI & Tech",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm",
       "impact": 4
     }
   ]
