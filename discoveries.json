@@ -1,13 +1,21 @@
 {
-  "date": "2026-12-08",
-  "last_updated": "2026-12-08 07:57 UTC",
+  "date": "2026-12-09",
+  "last_updated": "2026-12-09 07:21 UTC",
   "items": [
     {
-      "title": "Nuclear fusion breakthrough could help unlock the power of the Sun on Earth",
-      "summary": "Scientists at EPFL have developed a new theory that could help overcome one of the biggest challenges in nuclear fusion: keeping superheated plasma stable enough to produce energy efficiently. For more than four decades, researchers have known that heating plasma beyond a critical threshold dramatic",
-      "category": "AI & Tech",
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "summary": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Amba",
+      "category": "Space",
+      "source": "nasa.gov",
+      "source_url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "impact": 5
+    },
+    {
+      "title": "Four tiny molecular changes reveal a new way to rewire living cells",
+      "summary": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and other diseases.",
+      "category": "Medicine",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080914.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
       "impact": 5
     },
     {
@@ -19,27 +27,19 @@
       "impact": 4
     },
     {
-      "title": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
-      "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle str",
-      "category": "Science",
+      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
+      "summary": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the ordinary vibrational noise in a mechanical beam about as long as the width of a h",
+      "category": "AI & Tech",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
       "impact": 4
     },
     {
-      "title": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
-      "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communica",
-      "category": "Science",
+      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+      "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos p",
+      "category": "AI & Tech",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
-      "impact": 4
-    },
-    {
-      "title": "Uranus and Neptune look like twins, but their origins may be worlds apart",
-      "summary": "Uranus and Neptune may look like planetary twins, but their hidden chemistry suggests they have remarkably different origins. Using atmospheric observations and sophisticated computer models, an international team of researchers discovered that Neptune’s deep atmosphere appears significantly richer ",
-      "category": "Space",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261201200725.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
       "impact": 4
     }
   ]
