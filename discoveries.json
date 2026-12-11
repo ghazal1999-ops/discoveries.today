@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "last_updated": "2026-12-10 10:57 UTC",
+  "date": "2026-12-11",
+  "last_updated": "2026-12-11 11:51 UTC",
   "items": [
     {
       "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
@@ -11,19 +11,11 @@
       "impact": 5
     },
     {
-      "title": "Meat-eating dinosaurs may have eaten very differently than we thought",
-      "summary": "Meat-eating dinosaurs may have used their razor-sharp teeth more like steak knives than daggers. Experiments revealed that pulling their curved, serrated teeth backward through flesh required about one-third less force than biting straight down. The findings suggest that these prehistoric predators ",
+      "title": "A popular superfood could help fight vitamin B12 deficiency",
+      "summary": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional deficiency affecting over a billion people while reducing reliance on meat and dairy.",
       "category": "AI & Tech",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182501.htm",
-      "impact": 5
-    },
-    {
-      "title": "Four tiny molecular changes reveal a new way to rewire living cells",
-      "summary": "Scientists have discovered that tiny modifications to an enzyme can dramatically rewire cellular signaling without compromising its catalytic ability. The breakthrough could pave the way for more precise control over cellular behavior and new strategies for treating cancer and other diseases.",
-      "category": "Medicine",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182451.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
       "impact": 5
     },
     {
@@ -35,11 +27,19 @@
       "impact": 4
     },
     {
-      "title": "MIT physicists push a surprisingly large object to the brink of the quantum world",
-      "summary": "MIT physicists have brought a surprisingly large object to the brink of the quantum world simply by measuring its movements. Using laser light and sophisticated data filtering, the researchers stripped away much of the ordinary vibrational noise in a mechanical beam about as long as the width of a h",
+      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
+      "summary": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial l",
+      "category": "Space",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+      "impact": 4
+    },
+    {
+      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
+      "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos p",
       "category": "AI & Tech",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182454.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
       "impact": 4
     }
   ]
