@@ -1,15 +1,7 @@
 {
-  "date": "2026-12-11",
-  "last_updated": "2026-12-11 11:51 UTC",
+  "date": "2026-12-12",
+  "last_updated": "2026-12-12 12:01 UTC",
   "items": [
-    {
-      "title": "One earthquake can trigger another thousands of miles away. Now we may know why",
-      "summary": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away. Simulations suggest that passing seismic waves can increase fluid pressure inside geological faults, gradually weakening them without directly causing a rupture. This vul",
-      "category": "AI & Tech",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261208005146.htm",
-      "impact": 5
-    },
     {
       "title": "A popular superfood could help fight vitamin B12 deficiency",
       "summary": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional deficiency affecting over a billion people while reducing reliance on meat and dairy.",
@@ -19,11 +11,11 @@
       "impact": 5
     },
     {
-      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-      "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based",
+      "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
+      "summary": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet. Scientists suspect an ancient cosmic catastrophe may ",
       "category": "Space",
-      "source": "science.nasa.gov",
-      "source_url": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
       "impact": 4
     },
     {
@@ -35,11 +27,19 @@
       "impact": 4
     },
     {
-      "title": "The universe’s ghostliest particles expose a hidden limit of quantum physics",
-      "summary": "An ambitious proposal to create a laser from ghostly particles called neutrinos has collided with two fundamental barriers of physics. MIT researchers discovered that radioactive atoms recoil too violently to sustain the quantum effect needed to amplify neutrinos. Even more intriguingly, neutrinos p",
-      "category": "AI & Tech",
+      "title": "Earth may owe its existence to giant magnetic storms on dying stars",
+      "summary": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of",
+      "category": "Space",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261207182505.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
+      "impact": 4
+    },
+    {
+      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
+      "summary": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled with insomnia just as we do today, offering a reassuring persp",
+      "category": "Science",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
       "impact": 4
     }
   ]
