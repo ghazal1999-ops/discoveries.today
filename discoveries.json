@@ -1,13 +1,29 @@
 {
-  "date": "2026-12-12",
-  "last_updated": "2026-12-12 12:01 UTC",
+  "date": "2026-12-13",
+  "last_updated": "2026-12-13 09:51 UTC",
   "items": [
     {
-      "title": "A popular superfood could help fight vitamin B12 deficiency",
-      "summary": "By manipulating light conditions, scientists have transformed spirulina into a sustainable source of biologically active vitamin B12 that rivals beef. The breakthrough could help tackle a widespread nutritional deficiency affecting over a billion people while reducing reliance on meat and dairy.",
+      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+      "summary": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of",
+      "category": "Space",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+      "impact": 5
+    },
+    {
+      "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
+      "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
+      "category": "Medicine",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+      "impact": 5
+    },
+    {
+      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
+      "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
       "category": "AI & Tech",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209014632.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
       "impact": 5
     },
     {
@@ -19,27 +35,11 @@
       "impact": 4
     },
     {
-      "title": "NASA’s Jupiter-bound Europa Clipper spacecraft reveals a hidden side of Earth",
-      "summary": "NASA’s Europa Clipper captured spectacular infrared and crescent views of Earth during a flyby that accelerated its journey to Jupiter. The encounter provided a valuable test of the spacecraft’s ability to investigate Europa’s icy shell and search for conditions that could support extraterrestrial l",
-      "category": "Space",
+      "title": "A forgotten part of the female body may hold clues to infertility and cancer",
+      "summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer res",
+      "category": "Biology",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
-      "impact": 4
-    },
-    {
-      "title": "Earth may owe its existence to giant magnetic storms on dying stars",
-      "summary": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of",
-      "category": "Space",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
-      "impact": 4
-    },
-    {
-      "title": "Our obsession with perfect sleep may be what’s keeping us awake",
-      "summary": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled with insomnia just as we do today, offering a reassuring persp",
-      "category": "Science",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
       "impact": 4
     }
   ]
