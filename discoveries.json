@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-13",
-  "last_updated": "2026-12-13 09:51 UTC",
+  "date": "2026-12-14",
+  "last_updated": "2026-12-14 10:21 UTC",
   "items": [
     {
       "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
@@ -8,6 +8,14 @@
       "category": "Space",
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+      "impact": 5
+    },
+    {
+      "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
+      "summary": "NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and dim, Roman could help astronomers measure the universe with greater precision and",
+      "category": "Space",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
       "impact": 5
     },
     {
@@ -25,14 +33,6 @@
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
       "impact": 5
-    },
-    {
-      "title": "The year’s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
-      "summary": "The Geminid meteor shower is set to light up the night sky on December 13–14, with up to 50 meteors per hour and little interference from the Moon. Unlike most meteor showers, the Geminids originate from a mysterious asteroid rather than a comet. Scientists suspect an ancient cosmic catastrophe may ",
-      "category": "Space",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
-      "impact": 4
     },
     {
       "title": "A forgotten part of the female body may hold clues to infertility and cancer",
