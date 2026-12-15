@@ -1,29 +1,21 @@
 {
-  "date": "2026-12-14",
-  "last_updated": "2026-12-14 10:21 UTC",
+  "date": "2026-12-15",
+  "last_updated": "2026-12-15 16:18 UTC",
   "items": [
     {
-      "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
-      "summary": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of",
-      "category": "Space",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
-      "impact": 5
-    },
-    {
-      "title": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
-      "summary": "NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and dim, Roman could help astronomers measure the universe with greater precision and",
-      "category": "Space",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
-      "impact": 5
-    },
-    {
-      "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
-      "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access to lifesaving cancer treatments.",
+      "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+      "summary": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of A",
       "category": "Medicine",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+      "impact": 5
+    },
+    {
+      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+      "summary": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved betwee",
+      "category": "Science",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
       "impact": 5
     },
     {
@@ -35,11 +27,19 @@
       "impact": 5
     },
     {
-      "title": "A forgotten part of the female body may hold clues to infertility and cancer",
-      "summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer res",
-      "category": "Biology",
+      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
+      "summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to mat",
+      "category": "AI & Tech",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
+      "impact": 4
+    },
+    {
+      "title": "45,000-year-old bones reveal we may have had ancient human diets all wrong",
+      "summary": "Ancient Australians deliberately hunted a wide variety of animals nearly 50,000 years ago, using sophisticated ecological knowledge to thrive in an unpredictable climate. The discovery overturns a traditional assumption that early humans only diversified their diets when preferred foods became scarc",
+      "category": "Climate",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
       "impact": 4
     }
   ]
