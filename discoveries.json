@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "last_updated": "2026-12-18 01:51 UTC",
+  "date": "2026-12-19",
+  "last_updated": "2026-12-19 01:47 UTC",
   "items": [
     {
       "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
@@ -8,14 +8,6 @@
       "category": "AI & Tech",
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
-      "impact": 5
-    },
-    {
-      "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
-      "summary": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease. Researchers from Kindai University discovered that oral administration of arginine reduced the accumulation of toxic amyloid proteins, a major hallmark of A",
-      "category": "Medicine",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
       "impact": 5
     },
     {
@@ -27,20 +19,28 @@
       "impact": 5
     },
     {
-      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
-      "summary": "A newly identified Arctic bacterium appears to have an extraordinary survival strategy that combines characteristics of both plants and animals. Genetic evidence suggests it uses acetone to incorporate carbon dioxide into its metabolism while harvesting energy from sunlight. This unusual combination",
-      "category": "Climate",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074049.htm",
-      "impact": 4
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "summary": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moon",
+      "category": "Space",
+      "source": "nasa.gov",
+      "source_url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "impact": 5
     },
     {
-      "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
-      "summary": "A fundamental concept taught in chemistry classrooms around the world for nearly a century may be flawed. Using modern computer modeling, an Australian–U.K. research team discovered that the traditional explanation of how electrons behave inside molecules, known as the inductive effect, fails to mat",
+      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+      "summary": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement",
       "category": "AI & Tech",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261214203256.htm",
-      "impact": 4
+      "source": "nasa.gov",
+      "source_url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+      "impact": 5
+    },
+    {
+      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+      "summary": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unpr",
+      "category": "Space",
+      "source": "nasa.gov",
+      "source_url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+      "impact": 5
     }
   ]
 }
