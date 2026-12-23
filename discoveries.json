@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-22",
-  "last_updated": "2026-12-22 03:37 UTC",
+  "date": "2026-12-23",
+  "last_updated": "2026-12-23 02:59 UTC",
   "items": [
     {
-      "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
-      "summary": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-st",
-      "category": "Space",
+      "title": "This bacteria-powered computer gets more powerful as it grows",
+      "summary": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, ",
+      "category": "AI & Tech",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
       "impact": 5
     },
     {
@@ -19,27 +19,27 @@
       "impact": 5
     },
     {
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generat",
+      "category": "Space",
+      "source": "nasa.gov",
+      "source_url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "impact": 5
+    },
+    {
+      "title": "SpaceX makes historic double catch of Starship rocket",
+      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+      "category": "Space",
+      "source": "bbc.co.uk",
+      "source_url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+      "impact": 5
+    },
+    {
       "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
       "summary": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming could have profound consequences for the future of Greenland’s ic",
       "category": "AI & Tech",
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
-      "impact": 4
-    },
-    {
-      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-      "summary": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our ",
-      "category": "Space",
-      "source": "science.nasa.gov",
-      "source_url": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-      "impact": 4
-    },
-    {
-      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
-      "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
-      "category": "AI & Tech",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
       "impact": 4
     }
   ]
