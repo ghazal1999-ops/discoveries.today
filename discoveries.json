@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "last_updated": "2026-12-25 02:50 UTC",
+  "date": "2026-12-26",
+  "last_updated": "2026-12-26 02:41 UTC",
   "items": [
     {
       "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
@@ -8,14 +8,6 @@
       "category": "Science",
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
-      "impact": 5
-    },
-    {
-      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "summary": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generat",
-      "category": "Space",
-      "source": "nasa.gov",
-      "source_url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
       "impact": 5
     },
     {
@@ -40,6 +32,14 @@
       "category": "Medicine",
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+      "impact": 4
+    },
+    {
+      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+      "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
+      "category": "AI & Tech",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
       "impact": 4
     }
   ]
