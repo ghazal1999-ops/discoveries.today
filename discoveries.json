@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "last_updated": "2026-12-26 02:41 UTC",
+  "date": "2026-12-27",
+  "last_updated": "2026-12-27 02:07 UTC",
   "items": [
     {
       "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
@@ -11,6 +11,14 @@
       "impact": 5
     },
     {
+      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+      "summary": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is hig",
+      "category": "AI & Tech",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "impact": 4
+    },
+    {
       "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
       "summary": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
       "category": "AI & Tech",
@@ -19,27 +27,19 @@
       "impact": 4
     },
     {
+      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+      "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+      "category": "AI & Tech",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "impact": 4
+    },
+    {
       "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
       "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
       "category": "AI & Tech",
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-      "impact": 4
-    },
-    {
-      "title": "A bizarre contagious cancer is spreading from fish to fish",
-      "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
-      "category": "Medicine",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-      "impact": 4
-    },
-    {
-      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
-      "summary": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
-      "category": "AI & Tech",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
       "impact": 4
     }
   ]
