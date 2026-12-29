@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "last_updated": "2026-12-28 02:31 UTC",
+  "date": "2026-12-29",
+  "last_updated": "2026-12-29 04:30 UTC",
   "items": [
     {
       "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
@@ -19,27 +19,27 @@
       "impact": 5
     },
     {
-      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
-      "summary": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code. Experts believe the proof is hig",
-      "category": "AI & Tech",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
-      "impact": 4
-    },
-    {
-      "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
-      "summary": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires. The durable spray-on material could transform fire protection for everything from fabrics and cardboard to flexible devices.",
-      "category": "Science",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
-      "impact": 4
-    },
-    {
       "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
       "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
       "category": "AI & Tech",
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+      "impact": 4
+    },
+    {
+      "title": "A bizarre contagious cancer is spreading from fish to fish",
+      "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
+      "category": "Medicine",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+      "impact": 4
+    },
+    {
+      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
+      "category": "Science",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
       "impact": 4
     }
   ]
