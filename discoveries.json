@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "last_updated": "2026-12-29 04:30 UTC",
+  "date": "2026-12-30",
+  "last_updated": "2026-12-30 03:09 UTC",
   "items": [
     {
       "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
@@ -19,11 +19,19 @@
       "impact": 5
     },
     {
-      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-      "summary": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+      "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+      "summary": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths. The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks.",
       "category": "AI & Tech",
       "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+      "impact": 4
+    },
+    {
+      "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+      "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
+      "category": "Science",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
       "impact": 4
     },
     {
@@ -32,14 +40,6 @@
       "category": "Medicine",
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
-      "impact": 4
-    },
-    {
-      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
-      "summary": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S. adults by 2020, despite its potential cardiovascular benefits.",
-      "category": "Science",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
       "impact": 4
     }
   ]
