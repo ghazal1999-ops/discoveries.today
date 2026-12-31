@@ -1,15 +1,7 @@
 {
-  "date": "2026-12-30",
-  "last_updated": "2026-12-30 03:09 UTC",
+  "date": "2026-12-31",
+  "last_updated": "2026-12-31 03:15 UTC",
   "items": [
-    {
-      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
-      "summary": "UNESCO has warned that a Mediterranean tsunami is almost inevitable within its projected timeframe, while recent research highlights the earthquake hazards lurking beneath the region’s waters. With some waves capable of reaching shore in less than 10 minutes, European coastal communities are taking ",
-      "category": "Science",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261221073211.htm",
-      "impact": 5
-    },
     {
       "title": "US northeast braces for another powerful winter storm",
       "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
@@ -17,6 +9,22 @@
       "source": "bbc.co.uk",
       "source_url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
       "impact": 5
+    },
+    {
+      "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+      "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be w",
+      "category": "AI & Tech",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+      "impact": 4
+    },
+    {
+      "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+      "summary": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease. Researchers found that strawberry leaf extract improved movement and reduced nerve cell damage in mice with Parkinson’s-like symptoms.",
+      "category": "Medicine",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+      "impact": 4
     },
     {
       "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
@@ -32,14 +40,6 @@
       "category": "Science",
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
-      "impact": 4
-    },
-    {
-      "title": "A bizarre contagious cancer is spreading from fish to fish",
-      "summary": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
-      "category": "Medicine",
-      "source": "sciencedaily.com",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
       "impact": 4
     }
   ]
