@@ -1,15 +1,7 @@
 {
-  "date": "2027-01-01",
-  "last_updated": "2027-01-01 03:25 UTC",
+  "date": "2027-01-02",
+  "last_updated": "2027-01-02 02:59 UTC",
   "items": [
-    {
-      "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
-      "summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
-      "category": "Science",
-      "source": "bbc.co.uk",
-      "source_url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
-      "impact": 5
-    },
     {
       "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
       "summary": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail. Surprisingly, traditional goal-setting advice made little difference, suggesting that a more flexible, long-term approach may be w",
@@ -40,6 +32,14 @@
       "category": "Medicine",
       "source": "sciencedaily.com",
       "source_url": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+      "impact": 4
+    },
+    {
+      "title": "Life on Mars could be hiding just millimeters beneath the surface",
+      "summary": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year. Scientists have outlined five remarkable survival strategies that could help guide the search for living Martian microbes.",
+      "category": "Space",
+      "source": "sciencedaily.com",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
       "impact": 4
     }
   ]
